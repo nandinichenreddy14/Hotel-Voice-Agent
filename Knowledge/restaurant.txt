@@ -1,0 +1,12 @@
+Restaurant Timing
+
+Breakfast
+7 AM - 10 AM
+
+Lunch
+12 PM - 3 PM
+
+Dinner
+7 PM - 10 PM
+
+Vegetarian and Non-Vegetarian food available.

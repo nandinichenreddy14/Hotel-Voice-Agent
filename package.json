@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "type": "module",
+    "name": "sunrise-grand-hotel-ai",
+    "version": "1.0.0",
+    "description": "5-Star Luxury AI Hotel Voice Receptionist Web Application",
+    "scripts": {
+        "dev": "node preview-server.js",
+        "preview": "node preview-server.js",
+        "build": "echo 'Frontend assets ready in public/css and public/js'"
+    },
+    "devDependencies": {
+        "bootstrap": "^5.3.3",
+        "@fortawesome/fontawesome-free": "^6.5.1"
+    }
+}

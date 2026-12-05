@@ -1,0 +1,40 @@
+{
+    "rooms": [
+        {
+            "room": 101,
+            "type": "Standard",
+            "price": 2500,
+            "available": true
+        },
+        {
+            "room": 102,
+            "type": "Standard",
+            "price": 2500,
+            "available": true
+        },
+        {
+            "room": 201,
+            "type": "Deluxe",
+            "price": 4000,
+            "available": true
+        },
+        {
+            "room": 202,
+            "type": "Deluxe",
+            "price": 4000,
+            "available": true
+        },
+        {
+            "room": 301,
+            "type": "Suite",
+            "price": 7000,
+            "available": true
+        },
+        {
+            "room": 302,
+            "type": "Suite",
+            "price": 7000,
+            "available": true
+        }
+    ]
+}

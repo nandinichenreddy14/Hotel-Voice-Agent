@@ -1,0 +1,30 @@
+Standard Room
+
+Price: ₹2500
+
+Amenities:
+Free WiFi
+AC
+TV
+
+--------------------
+
+Deluxe Room
+
+Price: ₹4000
+
+Amenities:
+WiFi
+Balcony
+Mini Fridge
+
+--------------------
+
+Suite
+
+Price: ₹7000
+
+Amenities:
+King Bed
+Living Room
+Bathtub
